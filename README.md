@@ -20,6 +20,17 @@ npm test      # 需 Node 20+
 ]()
 
 
+## AI Agent / Skill / MCP
+
+- **Skill**：[SKILL.md](SKILL.md) 提供 AI agent 操作本平台的觸發情境、啟動方式、輸入輸出與安全守則。
+- **API**：本專案為純前端應用，**不提供 HTTP API**；介面（UI 頁面、備份 JSON／雨量 CSV 格式、匯出檔、內部模型函式）盤點見 [docs/API.md](docs/API.md)。
+- **MCP**：**未內建 MCP server**；建議 tool 映射與 wrapper 範例（未隨專案發布／測試）見 [mcp/README.md](mcp/README.md)。資料存於瀏覽器 localStorage，agent 僅能處理使用者匯出的備份檔，巡檢建議須人工覆核。
+
+- **Skill**: [SKILL.md](SKILL.md) describes when an AI agent should use this platform, how to run it, its inputs/outputs, and safety rules.
+- **API**: This is a browser-only app with **no HTTP API**; see [docs/API.md](docs/API.md) for the UI, backup-JSON / rain-CSV formats, exports, and internal model functions.
+- **MCP**: **No MCP server is built in**; see [mcp/README.md](mcp/README.md) for a suggested (not shipped/tested) tool mapping and wrapper example. Data stays in browser localStorage, so agents can only work on user-exported backups, and inspection suggestions require human approval.
+
+
 ## 授權 / License
 
 本專案採用 MIT License，詳見 [LICENSE](LICENSE)。創作者：HHHuang。
