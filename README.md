@@ -19,3 +19,9 @@ npm test      # 需 Node 20+
 - 稽核紀錄目前存於瀏覽器本機，不具不可竄改性。
 ]()
 
+
+## 授權 / License
+
+本專案採用 MIT License，詳見 [LICENSE](LICENSE)。創作者：HHHuang。
+
+This project is licensed under the MIT License. See [LICENSE](LICENSE). Creator: HHHuang.
