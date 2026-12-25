@@ -31,6 +31,13 @@ npm test      # 需 Node 20+
 - **MCP**: **No MCP server is built in**; see [mcp/README.md](mcp/README.md) for a suggested (not shipped/tested) tool mapping and wrapper example. Data stays in browser localStorage, so agents can only work on user-exported backups, and inspection suggestions require human approval.
 
 
+## Telegram 查詢與推播範例
+
+[`telegram/`](telegram/) 提供標準函式庫 Python Bot 範例：`/dashboard`、`/records`、`/risk`、`/plan` 指令查詢本機匯出的備份 JSON 與新事件訂閱推播（平台無 HTTP API；真實資料勿提交公開 repo）。token 只走環境變數、chat id 白名單，詳見 [telegram/README.md](telegram/README.md)。
+
+### Telegram query & push example
+
+[`telegram/`](telegram/) contains a standard-library Python bot example: `/dashboard`, `/records`, `/risk`, `/plan` queries against a locally exported backup JSON plus new-event subscription pushes (no HTTP API; never commit real data to a public repo). Token via environment only, chat-ID allow-list; see [telegram/README.md](telegram/README.md).
 ## 授權 / License
 
 本專案採用 MIT License，詳見 [LICENSE](LICENSE)。創作者：HHHuang。
