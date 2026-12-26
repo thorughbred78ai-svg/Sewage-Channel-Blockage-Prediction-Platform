@@ -1,3 +1,17 @@
+# Taoyuan Sewage Blockage Prediction — See blockage risk before flooding
+
+> **Pain point:** Sewer blockages surface only when streets flood. This platform predicts blockage risk for Taoyuan's sewage channels from open data.
+
+[English](#english) | [繁體中文](#zh-tw)
+
+**One-line install:** `git clone https://github.com/thorughbred78ai-svg/Sewage-Channel-Blockage-Prediction-Platform && cd Sewage-Channel-Blockage-Prediction-Platform && npm install && npm test`
+
+**Ecosystem:** [Taiwan GIS AI](https://github.com/thorughbred78ai-svg/taiwan-gis-ai) · [Gov Data MCP](https://github.com/thorughbred78ai-svg/taiwan-gov-data-mcp) · [Showcase](https://thorughbred78ai-svg.github.io/)
+
+---
+
+<a id="zh-tw"></a>
+
 # Sewage-Channel-Blockage-Prediction-Platform
  桃園市污水下水道堵塞預測平台
 
