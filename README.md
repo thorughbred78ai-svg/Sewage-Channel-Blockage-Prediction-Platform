@@ -61,3 +61,10 @@ npm test      # 需 Node 20+
 本專案採用 MIT License，詳見 [LICENSE](LICENSE)。創作者：HHHuang。
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE). Creator: HHHuang.
+
+---
+
+## Offline behaviour / 離線行為
+
+- 繁體中文：本機服務可離線啟動，但前端 CDN 資源與地圖圖磚需連網，離線時地圖可能空白、部分前端功能不可用；上游即時資料亦需連線至官方來源，斷網或來源失敗時資料無法更新、可能缺漏或過期，不得視為即時狀態或安全結論（無法判讀不等於安全）。本套未提供 service worker 離線快取。
+- English: The local service starts offline, but CDN assets and map tiles need connectivity, so offline the map may be blank and some front-end features unavailable; upstream realtime data also requires reaching the official sources, and when the network or a source fails the data cannot update and may be missing or stale — never treat it as live state or a safety conclusion (cannot-judge is not safe). No service-worker offline cache is provided.
