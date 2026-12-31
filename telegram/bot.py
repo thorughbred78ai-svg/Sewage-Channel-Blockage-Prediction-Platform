@@ -31,7 +31,7 @@ ERROR_HINT = (f"請先在平台「資料備份與還原」匯出備份 JSON，�
               "（或設定 SEWER_BACKUP_PATH）；真實資料勿提交公開 repo。")
 PUSH_TITLE = "🔔 污水下水道堵塞新事件"
 
-HELP = """桃園污水下水道堵塞查詢 / Sewage blockage platform
+HELP = """台灣污水下水道堵塞查詢 / Sewage blockage platform
 /dashboard - 事件彙總（總數、溢流、行政區／樣態分布）
 /records [關鍵字] - 搜尋事件（道路、管段、原因、行政區）
 /risk - 再發關注清單（簡化統計，非平台模型）

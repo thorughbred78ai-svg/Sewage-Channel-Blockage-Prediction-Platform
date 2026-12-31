@@ -4,6 +4,7 @@ All notable changes to Sewage-Channel-Blockage-Prediction-Platform are documente
 Format: Keep a Changelog; versioning: SemVer.
 
 ## [Unreleased]
+- Renamed project to 台灣污水下水道堵塞預測平台 (Taiwan Sewage Blockage Prediction), incl. page header/title. 2026-12-31.
 - hh-spec-v2 unified-spec migration (docs/CI/checker; no behaviour change).
 
 ## Unreleased

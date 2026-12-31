@@ -1,6 +1,6 @@
 # Contributing
 
-Thanks for contributing to Taoyuan Sewage Blockage Prediction — See blockage risk before flooding (MIT, HHHuang).
+Thanks for contributing to Taiwan Sewage Blockage Prediction — See blockage risk before flooding (MIT, HHHuang).
 
 - Read AGENTS.md and ARCHITECTURE.md first.
 - Bilingual zh-TW/English for user-facing text.

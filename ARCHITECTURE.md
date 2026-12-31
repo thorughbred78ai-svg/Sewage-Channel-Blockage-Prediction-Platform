@@ -1,4 +1,4 @@
-# Architecture — Taoyuan Sewage Blockage Prediction — See blockage risk before flooding
+# Architecture — Taiwan Sewage Blockage Prediction — See blockage risk before flooding
 
 ## Overview
 Public MIT service/tool (`Sewage-Channel-Blockage-Prediction-Platform`), bilingual zh-TW/English, local-first.

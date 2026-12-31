@@ -1,9 +1,9 @@
 ---
 name: sewage-channel-blockage-prediction
-description: Use when the user asks to operate, test, deploy, or interpret this Taoyuan sewage-channel blockage prediction platform — e.g. recording historical blockage events, importing rain CSV or backup JSON, ranking pipes by recurrence risk over 30/60/90/180 days, drafting an inspection plan, or exporting events/audit data. Not a real-time sensor system and not a substitute for professional human judgement.
+description: Use when the user asks to operate, test, deploy, or interpret this Taiwan sewage-channel blockage prediction platform — e.g. recording historical blockage events, importing rain CSV or backup JSON, ranking pipes by recurrence risk over 30/60/90/180 days, drafting an inspection plan, or exporting events/audit data. Not a real-time sensor system and not a substitute for professional human judgement.
 ---
 
-# Sewage Channel Blockage Prediction Platform（桃園市污水下水道堵塞預測平台）
+# Sewage Channel Blockage Prediction Platform（台灣污水下水道堵塞預測平台）
 
 ## 用途 / Purpose
 
@@ -89,5 +89,5 @@ npm test   # node --test tests/platform.test.mjs
 
 ## 雙語摘要 / Bilingual summary
 
-- 中文：瀏覽器本機運算的桃園污水管段堵塞再發風險排行工具；輸入歷史事件與雨量，輸出風險分數、機率與巡檢建議，人工覆核後才生效。無 HTTP API、無 MCP server。
-- English: A browser-local tool that ranks Taoyuan sewer segments by blockage-recurrence risk from historical events and rainfall, producing risk scores, probabilities, and inspection suggestions that require human approval. No HTTP API and no built-in MCP server.
+- 中文：瀏覽器本機運算的台灣污水管段堵塞再發風險排行工具；輸入歷史事件與雨量，輸出風險分數、機率與巡檢建議，人工覆核後才生效。無 HTTP API、無 MCP server。
+- English: A browser-local tool that ranks Taiwan sewer segments by blockage-recurrence risk from historical events and rainfall, producing risk scores, probabilities, and inspection suggestions that require human approval. No HTTP API and no built-in MCP server.

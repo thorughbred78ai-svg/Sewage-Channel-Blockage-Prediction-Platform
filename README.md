@@ -1,8 +1,8 @@
-# Taoyuan Sewage Blockage Prediction — See blockage risk before flooding
+# Taiwan Sewage Blockage Prediction — See blockage risk before flooding
 
 <a id="english"></a>
 
-> **Pain point:** Sewer blockages surface only when streets flood. This platform predicts blockage risk for Taoyuan's sewage channels from open data.
+> **Pain point:** Sewer blockages surface only when streets flood. This platform predicts blockage risk for Taiwan's sewage channels from open data.
 
 [English](#english) | [繁體中文](#zh-tw)
 
@@ -17,7 +17,7 @@
 <a id="zh-tw"></a>
 
 # Sewage-Channel-Blockage-Prediction-Platform
- 污水下水道堵塞預測平台
+ 台灣污水下水道堵塞預測平台
 
 純前端單頁應用（`site/index.html`），資料僅存瀏覽器 localStorage，AI 預測於本機以統計模型計算，不外送資料。
 

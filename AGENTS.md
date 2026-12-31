@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Project: Taoyuan Sewage Blockage Prediction — See blockage risk before flooding (`Sewage-Channel-Blockage-Prediction-Platform`), public MIT, creator HHHuang.
+Project: Taiwan Sewage Blockage Prediction — See blockage risk before flooding (`Sewage-Channel-Blockage-Prediction-Platform`), public MIT, creator HHHuang.
 
 ## For AI agents
 - Read README.md, ARCHITECTURE.md, SKILL.md (if present) before changing code.
