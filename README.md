@@ -17,7 +17,7 @@
 <a id="zh-tw"></a>
 
 # Sewage-Channel-Blockage-Prediction-Platform
- 桃園市污水下水道堵塞預測平台
+ 污水下水道堵塞預測平台
 
 純前端單頁應用（`site/index.html`），資料僅存瀏覽器 localStorage，AI 預測於本機以統計模型計算，不外送資料。
 
